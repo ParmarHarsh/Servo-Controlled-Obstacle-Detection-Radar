@@ -1,0 +1,14 @@
+# Arduino compiled files
+*.hex
+*.elf
+*.bin
+
+# Processing cache files
+*.txt
+*.class
+*.out
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
